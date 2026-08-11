@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register Member</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.form-box{
+    width:400px;
+    background:rgba(255,255,255,0.95);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    padding:35px;
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+    animation:fadeIn .7s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+h2{
+    text-align:center;
+    color:#1e3a8a;
+    margin-bottom:25px;
+    font-size:30px;
+}
+
+label{
+    display:block;
+    margin:15px 0 8px;
+    color:#374151;
+    font-weight:bold;
+}
+
+input{
+    width:100%;
+    padding:13px;
+    border:2px solid #d1d5db;
+    border-radius:10px;
+    outline:none;
+    font-size:15px;
+    transition:.3s;
+}
+
+input:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 10px rgba(37,99,235,.3);
+}
+
+button{
+    width:100%;
+    margin-top:25px;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+    transform:scale(1.03);
+}
+
+.back-link{
+    display:block;
+    margin-top:18px;
+    text-align:center;
+    text-decoration:none;
+    background:#10b981;
+    color:white;
+    padding:12px;
+    border-radius:10px;
+    transition:.3s;
+    font-weight:bold;
+}
+
+.back-link:hover{
+    background:#059669;
+    transform:scale(1.03);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="form-box">
+
+<h2>📚 Register Member</h2>
+
+<!-- 
+<form action="otp.html" method="post">
+ -->
+
+ <form action="http://localhost:8082/Libarary_management/register" method="post">
+<label>Name</label>
+<input type="text"
+       name="name"
+       placeholder="Enter Member Name"
+       required>
+
+<label>Password</label>
+<input type="password"
+       name="password"
+       placeholder="Enter Password"
+       required>
+
+<label>Location</label>
+<input type="text"
+       name="location"
+       placeholder="Enter Location"
+       required>
+
+<label>Mobile Number</label>
+<input type="text"
+       name="mobile"
+       placeholder="Enter Mobile Number"
+       required>
+
+<button type="submit"> Register Member </button>
+
+</form>
+
+<a href="dashboard.html" class="back-link">⬅ Back to Dashboard</a>
+
+</div>
+
+</body>
+</html>

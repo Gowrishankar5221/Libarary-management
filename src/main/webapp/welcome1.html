@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RGS Library</title>
+<style>
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-family: Arial, sans-serif;
+	color: #fff;
+	min-height: 100vh;
+	background: linear-gradient(135deg, #0f172a, #1e3a8a, #0f766e);
+}
+
+nav {
+	height: 70px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 0 9%;
+	background: rgba(15, 23, 42, .72);
+}
+
+.logo {
+	font-size: 23px;
+	font-weight: bold;
+}
+
+.logo span {
+	color: #67e8f9;
+}
+
+.login-btn, .start-btn {
+	text-decoration: none;
+	color: #fff;
+	background: #2563eb;
+	padding: 11px 22px;
+	border-radius: 7px;
+	font-weight: bold;
+	transition: .2s;
+}
+
+.login-btn:hover, .start-btn:hover {
+	background: #1d4ed8;
+}
+
+.hero {
+	text-align: center;
+	padding: 75px 20px 42px;
+}
+
+.io {
+	text-decoration: none;
+	color: white;
+}
+
+.hero h1 {
+	font-size: clamp(32px, 5vw, 54px);
+	margin-bottom: 18px;
+}
+
+.hero h1 span {
+	color: #67e8f9;
+}
+
+.hero p {
+	max-width: 700px;
+	margin: auto;
+	font-size: 18px;
+	line-height: 1.7;
+	color: #dbeafe;
+}
+
+.hero .start-btn {
+	display: inline-block;
+	margin-top: 28px;
+	background: #0891b2;
+}
+
+.modules {
+	max-width: 1100px;
+	margin: 15px auto 60px;
+	padding: 0 20px;
+}
+
+.modules h2 {
+	text-align: center;
+	font-size: 28px;
+	margin-bottom: 28px;
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+	gap: 18px;
+}
+
+.card {
+	text-decoration: none;
+	height: 225px;
+	padding: 24px 18px;
+	text-align: center;
+	border: 1px solid rgba(255, 255, 255, .16);
+	border-radius: 12px;
+	background: rgba(255, 255, 255, .10);
+	box-shadow: 0 6px 18px rgba(0, 0, 0, .15);
+	transition: transform .2s, background .2s;
+	height: 200px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+.card:hover {
+	transform: translateY(-6px);
+	background: #4665a5;
+}
+
+.icon {
+	font-size: 30px;
+	margin-bottom: 12px;
+}
+
+.card h3 {
+	font-size: 18px;
+	margin-bottom: 8px;
+}
+
+.card p {
+	font-size: 13px;
+	color: #dbeafe;
+	line-height: 1.5;
+}
+
+footer {
+	text-align: center;
+	padding: 18px;
+	color: #bfdbfe;
+	background: rgba(15, 23, 42, .6);
+}
+</style>
+</head>
+<body>
+
+	<nav>
+		<div class="logo">📚 RGS Library</div>
+		<a href="login.html" class="login-btn">Admin Login</a>
+	</nav>
+
+	<section class="hero">
+		<h1>
+			Welcome to the <span>RGS Library </span>
+		</h1>
+		<p>A simple and efficient system to manage books, members, book
+			issues, returns, and library records in one secure place.</p>
+		<a href="login.html" class="start-btn">Get Started →</a>
+	</section>
+
+	<section class="modules">
+		<h2>Books Status</h2>
+
+		<div class="grid">
+			<a href="login.html" class="io"><div class="card">
+					<div class="icon">🔐</div>
+					<h3>User Login</h3>
+					<p>Secure administrator login.</p>
+				</div></a> 
+				
+				<a href="alogin.html" class="io"><div class="card">
+					<div class="icon">🔐</div>
+					<h3>Admin Login</h3>
+					<p>Secure administrator login.</p>
+				</div></a> <a href="dashboard.html" class="io"><div class="card">
+					<div class="icon">📊</div>
+					<h3>Dashboard</h3>
+					<p>View book and issue statistics.</p>
+				</div></a> 
+				
+				<a href="alogin.html" class="io"><div class="card">
+					<div class="icon">➕</div>
+					<h3>Add Book</h3>
+					<p>Add new books to the library.</p>
+				</div>
+				
+				</a> 
+				
+				<a href="http://localhost:8082/Libarary_management/list" class="io"><div class="card">
+					<div class="icon">📖</div>
+					<h3>View Books</h3>
+					<p>Browse all available books.</p>
+				</div></a> 
+				
+				<a href="search.html" class="io"><div class="card">
+					<div class="icon">🔎</div>
+					<h3>Search Book</h3>
+					<p>Find books by name or author.</p>
+				</div></a> 
+				
+				<a href="alogin.html" class="io"><div class="card">
+					<div class="icon">✏️</div>
+					<h3>Update Book</h3>
+					<p>Edit book information and quantity.</p>
+				</div></a> 
+				
+				
+				<a href="alogin.html" class="io"><div class="card">
+					<div class="icon">🗑️</div>
+					<h3>Delete Book</h3>
+					<p>Remove unwanted book records.</p>
+				</div></a> 
+				
+				
+				<a href="register.html" class="io"><div class="card">
+					<div class="icon">👤</div>
+					<h3>Register Member</h3>
+					<p>Add new library members.</p>
+				</div></a> 
+				
+				
+				<a href="alogin.html" class="io"><div class="card">
+					<div class="icon">📤</div>
+					<h3>Issue Book</h3>
+					<p>Issue books to registered members.</p>
+				</div></a> 
+				
+				
+				<a href="alogin.html" class="io"><div class="card">
+					<div class="icon">📥</div>
+					<h3>Return Book</h3>
+					<p>Record returned books and update stock.</p>
+				</div></a> 
+				
+				
+				
+				<a href="" class="io"><div class="card">
+					<div class="icon">🚪</div>
+					<h3>Logout</h3>
+					<p>Safely end the admin session.</p>
+				</div></a>
+		</div>
+	</section>
+
+	<footer> © 2026 Library Management System </footer>
+
+</body>
+</html>

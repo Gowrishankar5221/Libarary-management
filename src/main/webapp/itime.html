@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Issue Book | RGS Library</title>
+
+<style>
+* {
+	box-sizing: border-box;
+	font-family: Arial, sans-serif;
+}
+
+body {
+	min-height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin: 0;
+	background: #f1f5f9;
+}
+
+.form-box {
+	width: 100%;
+	max-width: 450px;
+	padding: 30px;
+	background: white;
+	border-radius: 10px;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+h2 {
+	margin: 0 0 25px;
+	color: #1e293b;
+	text-align: center;
+}
+
+label {
+	display: block;
+	margin: 15px 0 7px;
+	color: #334155;
+	font-size: 14px;
+	font-weight: bold;
+}
+
+input, select {
+	width: 100%;
+	padding: 12px;
+	color: #1e293b;
+	font-size: 15px;
+	outline: none;
+	border: 1px solid #cbd5e1;
+	border-radius: 6px;
+}
+
+input:focus, select:focus {
+	border-color: #2563eb;
+}
+
+button {
+	width: 100%;
+	padding: 12px;
+	margin-top: 25px;
+	color: white;
+	font-size: 16px;
+	font-weight: bold;
+	cursor: pointer;
+	border: none;
+	border-radius: 6px;
+	background: #2563eb;
+}
+
+button:hover {
+	background: #1d4ed8;
+}
+
+.back-link {
+	display: block;
+	margin-top: 18px;
+	color: #2563eb;
+	font-size: 14px;
+	text-align: center;
+	text-decoration: none;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+	min-height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background: linear-gradient(135deg, #0f172a, #1e3a8a, #0f766e);
+	padding: 20px;
+}
+
+.form-box {
+	width: 100%;
+	max-width: 480px;
+	background: rgba(255, 255, 255, 0.12);
+	backdrop-filter: blur(12px);
+	border: 1px solid rgba(255, 255, 255, 0.2);
+	border-radius: 18px;
+	padding: 35px;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+	color: white;
+}
+
+h2 {
+	text-align: center;
+	margin-bottom: 25px;
+	font-size: 30px;
+	color: #fff;
+}
+
+label {
+	display: block;
+	margin: 15px 0 8px;
+	font-size: 15px;
+	font-weight: 600;
+	color: #e2e8f0;
+}
+
+input, select {
+	width: 100%;
+	padding: 13px;
+	font-size: 15px;
+	border-radius: 8px;
+	border: 1px solid rgba(255, 255, 255, 0.3);
+	background: rgba(255, 255, 255, 0.15);
+	color: white;
+	outline: none;
+	transition: all 0.3s ease;
+}
+
+input::placeholder {
+	color: #d1d5db;
+}
+
+input:focus, select:focus {
+	border-color: #67e8f9;
+	background: rgba(255, 255, 255, 0.22);
+	box-shadow: 0 0 10px rgba(103, 232, 249, 0.4);
+}
+
+select option {
+	color: black;
+}
+
+button {
+	width: 100%;
+	padding: 14px;
+	margin-top: 28px;
+	border: none;
+	border-radius: 8px;
+	background: #06b6d4;
+	color: white;
+	font-size: 17px;
+	font-weight: bold;
+	cursor: pointer;
+	transition: 0.3s;
+}
+
+button:hover {
+	background: #0891b2;
+	transform: translateY(-2px);
+}
+
+button:active {
+	transform: scale(0.98);
+}
+
+.back-link {
+	display: block;
+	text-align: center;
+	margin-top: 18px;
+	color: #67e8f9;
+	text-decoration: none;
+	font-weight: bold;
+	transition: 0.3s;
+}
+
+.back-link:hover {
+	color: #ffffff;
+	text-decoration: underline;
+}
+
+@media ( max-width : 500px) {
+	.form-box {
+		padding: 25px;
+	}
+	h2 {
+		font-size: 26px;
+	}
+	input, select, button {
+		font-size: 14px;
+	}
+}
+</style>
+</head>
+<body>
+
+	<div class="form-box">
+		<h2>Issue Book</h2>
+
+		<form action="itime" method="post">
+
+			<label for="memberId">Member ID</label> <input type="number"
+				id="memberId" name="memberId" placeholder="Enter member ID" required>
+
+			<label for="bookId">Book ID</label> <input type="number" id="bookId"
+				name="bookId" placeholder="Enter book ID" required> 
+				
+				
+				
+				<label
+				for="issueDate">Issue Date</label> <input type="date" id="issueDate"
+				name="issueDate" required> 
+				
+				
+				
+				<!--  <label for="returnDate">Return
+				Date</label> <input type="date" id="returnDate" name="returnDate" required>-->
+
+			<label for="status">Status</label> <select id="status" name="status"
+				required>
+				
+				<option value="Issued">Issued</option>
+				
+			</select>
+
+			<button type="submit">Issue Book</button>
+		</form>
+
+		<a href="dashboard.html" class="back-link">Back to Dashboard</a>
+	</div>
+
+</body>
+</html>

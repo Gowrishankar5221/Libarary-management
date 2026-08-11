@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Library System | OTP Verification</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #5b21b6, #2563eb, #06b6d4);
+      overflow: hidden;
+    }
+
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.13);
+    }
+
+    body::before {
+      width: 300px;
+      height: 300px;
+      top: -100px;
+      left: -100px;
+    }
+
+    body::after {
+      width: 400px;
+      height: 400px;
+      right: -150px;
+      bottom: -150px;
+    }
+
+    .otp-card {
+      position: relative;
+      z-index: 1;
+      width: min(92%, 420px);
+      padding: 35px 30px;
+      text-align: center;
+      color: white;
+      border-radius: 22px;
+      background: rgba(20, 20, 70, 0.38);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+      backdrop-filter: blur(12px);
+    }
+
+    .icon {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 15px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      font-size: 34px;
+      background: linear-gradient(135deg, #fbbf24, #f97316);
+      box-shadow: 0 7px 18px rgba(249, 115, 22, 0.4);
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 28px;
+    }
+
+    p {
+      margin: 0;
+      color: #e0e7ff;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .otp-inputs {
+      display: flex;
+      justify-content: center;
+      gap: 9px;
+      margin: 28px 0;
+    }
+
+    .otp-inputs input {
+      width: 150px;
+      height: 54px;
+      border: 2px solid rgba(255, 255, 255, 0.45);
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.16);
+      color: white;
+      text-align: center;
+      font-size: 23px;
+      font-weight: bold;
+      outline: none;
+    }
+
+    .otp-inputs input:focus {
+      border-color: #fbbf24;
+      background: rgba(255, 255, 255, 0.28);
+      box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.28);
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 10px;
+      color: #3b0764;
+      background: linear-gradient(90deg, #fbbf24, #fb923c);
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(251, 146, 60, 0.45);
+    }
+
+    .resend {
+      margin-top: 22px;
+      font-size: 14px;
+      color: #e0e7ff;
+    }
+
+    .resend a {
+      color: #fbbf24;
+      font-weight: bold;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="otp-card">
+    <div class="icon">📚</div>
+    <h1>Verify Your OTP</h1>
+    <p>Enter the 4-digit OTP sent to your mobile number.</p>
+
+    <form action="otp" method="post">
+      <div class="otp-inputs">
+        <input type="text" name="otp" maxlength="4" inputmode="numeric" required autofocus>
+        
+      </div>
+
+      <button type="submit">Verify OTP</button>
+    </form>
+
+    <div class="resend">
+      Didn't receive it? <a href="#">Resend OTP</a>
+    </div>
+  </main>
+
+  
+</body>

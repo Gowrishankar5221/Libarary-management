@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome | RGS Library</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      color: white;
+      background: linear-gradient(135deg, #0f172a, #1e3a8a, #0f766e);
+    }
+
+    nav {
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(15, 23, 42, 0.7);
+    }
+
+    .logo {
+      font-size: 23px;
+      font-weight: bold;
+    }
+
+    .logo span {
+      color: #67e8f9;
+    }
+
+    .welcome {
+      min-height: calc(100vh - 70px);
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 12px;
+      font-size: clamp(32px, 5vw, 48px);
+    }
+
+    .welcome > p {
+      max-width: 620px;
+      margin-bottom: 38px;
+      color: #dbeafe;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .login-cards {
+      width: min(100%, 1000px);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      min-height: 240px;
+      padding: 35px 25px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-decoration: none;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 14px;
+      background: #36518c;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-7px);
+      background: #4665a5;
+    }
+
+    .icon {
+      margin-bottom: 18px;
+      font-size: 44px;
+    }
+
+    .card h2 {
+      margin-bottom: 12px;
+      font-size: 25px;
+    }
+
+    .card p {
+      color: #dbeafe;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 800px) {
+      .login-cards {
+        grid-template-columns: 1fr;
+        max-width: 340px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">📚 RGS <span>Library</span></div>
+  </nav>
+
+  <main class="welcome">
+    <h1>Welcome to RGS Library</h1>
+    <p>Select an option to continue to the Library Management System.</p>
+
+    <div class="login-cards">
+
+      <a href="login.html" class="card">
+        <div class="icon">👤</div>
+        <h2>User Login</h2>
+        <p>Login to view and access library services.</p>
+      </a>
+
+      <a href="alogin.html" class="card">
+        <div class="icon">🔐</div>
+        <h2>Admin Login</h2>
+        <p>Login to manage books, members, and records.</p>
+      </a>
+
+      <a href="register.html" class="card">
+        <div class="icon">📝</div>
+        <h2>Register</h2>
+        <p>Create a new library member account.</p>
+      </a>
+
+    </div>
+  </main>
+
+</body>
+</html>

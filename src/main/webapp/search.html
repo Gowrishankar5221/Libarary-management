@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Search Book</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      background: linear-gradient(135deg, #0f172a, #1e3a8a, #0f766e);
+    }
+
+    .search-card {
+      width: min(90%, 420px);
+      padding: 35px;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, .2);
+      border-radius: 14px;
+      background: #36518c;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, .25);
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    p {
+      color: #dbeafe;
+    }
+
+    label {
+      display: block;
+      margin: 25px 0 8px;
+      text-align: left;
+      font-weight: bold;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      font-size: 16px;
+      border: 1px solid #93c5fd;
+      border-radius: 6px;
+      outline: none;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 25px;
+      padding: 12px;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+      border-radius: 6px;
+      background: #2563eb;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+    }
+  </style>
+</head>
+<body>
+
+  <form class="search-card" action="search" method="get">
+    <h1>Search Book</h1>
+    <p>Enter a Book ID to view its details.</p>
+
+    <label for="bookId">Book ID</label>
+    <input type="number" id="bookId" name="bookId"
+           placeholder="Enter book ID" min="1" required>
+
+    <button type="submit">Search Book</button>
+  </form>
+
+</body>
+</html>

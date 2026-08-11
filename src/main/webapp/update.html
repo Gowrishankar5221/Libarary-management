@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Update Book | Library Management System</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      color: #f8fafc;
+      background: linear-gradient(135deg, #2e1065, #701a75, #9d174d);
+    }
+
+    .header {
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 30px;
+      background: rgba(46, 16, 101, 0.9);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: bold;
+    }
+
+    .logo span {
+      color: #f9a8d4;
+    }
+
+    .logout-btn {
+      padding: 10px 16px;
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 6px;
+      background: #db2777;
+    }
+
+    .logout-btn:hover {
+      background: #be185d;
+    }
+
+    .content {
+      min-height: calc(100vh - 70px);
+      padding: 35px 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .content h1 {
+      margin-bottom: 8px;
+      font-size: 30px;
+      text-align: center;
+    }
+
+    .content > p {
+      margin-bottom: 28px;
+      color: #fce7f3;
+      text-align: center;
+    }
+
+    .form-card {
+      width: 100%;
+      max-width: 760px;
+      padding: 30px;
+      color: #3b0764;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.96);
+      box-shadow: 0 8px 24px rgba(46, 16, 101, 0.35);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .form-group.full-width {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      margin-bottom: 8px;
+      color: #581c87;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    input,
+    select {
+      width: 100%;
+      padding: 12px;
+      color: #3b0764;
+      font-size: 15px;
+      outline: none;
+      border: 1px solid #d8b4fe;
+      border-radius: 6px;
+      background: #fdf4ff;
+    }
+
+    input:focus,
+    select:focus {
+      border-color: #a855f7;
+    }
+
+    .button-group {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    button,
+    .cancel-btn {
+      padding: 12px 20px;
+      color: white;
+      font-size: 15px;
+      font-weight: bold;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      border-radius: 6px;
+    }
+
+    .update-btn {
+      background: #9333ea;
+    }
+
+    .update-btn:hover {
+      background: #7e22ce;
+    }
+
+    .cancel-btn {
+      background: #db2777;
+    }
+
+    .cancel-btn:hover {
+      background: #be185d;
+    }
+
+    @media (max-width: 650px) {
+      .header {
+        padding: 0 18px;
+      }
+
+      .logo {
+        font-size: 16px;
+      }
+
+      .form-card {
+        padding: 22px;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .form-group.full-width {
+        grid-column: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">📚 Library <span>Management System</span></div>
+    <a href="login.html" class="logout-btn">Logout</a>
+  </header>
+
+  <main class="content">
+    <h1>Update Book</h1>
+    <p>Enter the book ID and updated details below.</p>
+
+    <form class="form-card" action="update" method="post">
+
+      <div class="form-grid">
+
+        <div class="form-group full-width">
+          <label for="bookId">Book ID</label>
+          <input type="number" id="bookId" name="bookId"
+                 placeholder="Enter book ID" min="1" required>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="bookName">Book Name</label>
+          <input type="text" id="bookName" name="bookName"
+                 placeholder="Enter book name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="authorName">Author Name</label>
+          <input type="text" id="authorName" name="authorName"
+                 placeholder="Enter author name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="category">Category</label>
+          <select id="category" name="category" required>
+            <option value="">Select category</option>
+            <option value="Fiction">Fiction</option>
+            <option value="Science">Science</option>
+            <option value="Technology">Technology</option>
+            <option value="History">History</option>
+            <option value="Education">Education</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="price">Price</label>
+          <input type="number" id="price" name="price"
+                 placeholder="Enter price" min="0" required>
+        </div>
+
+        <div class="form-group">
+          <label for="quantity">Quantity</label>
+          <input type="number" id="quantity" name="quantity"
+                 placeholder="Enter quantity" min="0" required>
+        </div>
+
+        <div class="form-group">
+          <label for="status">Status</label>
+          <select id="status" name="status" required>
+            <option value="Available">Available</option>
+            <option value="Unavailable">Unavailable</option>
+          </select>
+        </div>
+
+      </div>
+
+      <div class="button-group">
+        <button type="submit" class="update-btn">Update Book</button>
+        <a href="dashboard.html" class="cancel-btn">Cancel</a>
+      </div>
+
+    </form>
+  </main>
+
+</body>
+</html>
